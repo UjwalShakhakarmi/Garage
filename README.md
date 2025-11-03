@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## 🎨 Design System
+
+This project uses a comprehensive CSS variable-based color system. See [COLOR_GUIDE.md](./COLOR_GUIDE.md) for detailed documentation on:
+
+- Brand colors (Primary Yellow & Secondary Blue)
+- Background colors and gradients
+- Text color hierarchy
+- Component color patterns
+- Usage examples and best practices
+
+**Quick Reference:**
+
+- Primary: `var(--primary)` - Yellow (#ffcc00)
+- Secondary: `var(--secondary)` - Blue (#163db8)
+- All variables defined in `src/app/globals.css`
+
 ## Getting Started
 
 First, run the development server:
