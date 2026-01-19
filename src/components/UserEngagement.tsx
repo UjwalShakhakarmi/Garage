@@ -41,7 +41,7 @@ export default function UserEngagement() {
     animateCounter(usersRef.current, 2.8, "M+", 1);
   }, []);
   return (
-    <main className="min-h-[40vh] flex items-center justify-center p-8 bg-black">
+    <main className="min-h-[40vh] flex items-center justify-center p-8 bg-[var(--bg-primary)]">
       <div ref={containerRef} className="w-full max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8">
           {/* Vehicles Served */}

@@ -120,7 +120,10 @@ const AboutUs = () => {
     animateCO2Counter(co2Ref.current, 579999);
   }, []);
   return (
-    <section ref={cngContainerRef} className="bg-black py-20 px-12">
+    <section
+      ref={cngContainerRef}
+      className="bg-[var(--bg-primary)] py-20 px-12"
+    >
       <div className=" mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left: Image */}
@@ -174,7 +177,7 @@ const AboutUs = () => {
 
             <button
               ref={buttonRef}
-              className="flex items-center gap-2 bg-yellow-500 hover:bg-yellow-600 text-black font-normal px-6 py-3 rounded-lg transition-colors"
+              className="flex items-center gap-2 bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--button-text-primary)] font-normal px-6 py-3 rounded-lg transition-colors"
             >
               Know More
               <MoveRight strokeWidth={0.75} />

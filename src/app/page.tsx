@@ -21,10 +21,8 @@ export default function Home() {
         <Features />
         <UserEngagement />
         <VideoSection />
-
         <TestimonialsSection />
         <Brands />
-
         <LocateUsSection />
       </main>
     </div>

@@ -193,13 +193,13 @@ export default function FooterSection() {
   return (
     <footer
       ref={footerRef}
-      className="bg-zinc-900 text-white py-16 px-6 relative overflow-hidden"
+      className="bg-[var(--bg-zinc-900)] text-[var(--text-primary)] py-16 px-6 relative overflow-hidden"
     >
       {/* Background pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-10 left-10 w-32 h-32 border border-yellow-400 rounded-full"></div>
-        <div className="absolute bottom-20 right-20 w-24 h-24 border border-yellow-400 rounded-full"></div>
-        <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-yellow-400 rounded-full"></div>
+        <div className="absolute top-10 left-10 w-32 h-32 border border-[var(--primary)] rounded-full"></div>
+        <div className="absolute bottom-20 right-20 w-24 h-24 border border-[var(--primary)] rounded-full"></div>
+        <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-[var(--primary)] rounded-full"></div>
       </div>
 
       <div className="max-w-7xl mx-auto">
@@ -212,13 +212,13 @@ export default function FooterSection() {
             >
               Need the world's best
               <br />
-              <span className="text-yellow-400">multi brand</span> bike
+              <span className="text-[var(--primary)]">multi brand</span> bike
               workshop?
             </h2>
 
             <button
               ref={buttonRef}
-              className="bg-yellow-400 text-black px-8 py-4 rounded-full font-normal flex items-center gap-3 hover:bg-yellow-300 transition-colors group cursor-pointer"
+              className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--button-text-primary)] px-8 py-4 rounded-full font-normal flex items-center gap-3 transition-colors group cursor-pointer"
             >
               Schedule a Pickup
               <ArrowRight
@@ -230,31 +230,33 @@ export default function FooterSection() {
             <div ref={socialRef} className="flex gap-4">
               <a
                 href="#"
-                className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-black transition-colors"
+                className="w-10 h-10 bg-[var(--bg-zinc-800)] rounded-full flex items-center justify-center hover:bg-[var(--primary)] hover:text-[var(--button-text-primary)] transition-colors"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-black transition-colors"
+                className="w-10 h-10 bg-[var(--bg-zinc-800)] rounded-full flex items-center justify-center hover:bg-[var(--primary)] hover:text-[var(--button-text-primary)] transition-colors"
               >
                 <Twitter className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-black transition-colors"
+                className="w-10 h-10 bg-[var(--bg-zinc-800)] rounded-full flex items-center justify-center hover:bg-[var(--primary)] hover:text-[var(--button-text-primary)] transition-colors"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-yellow-400 hover:text-black transition-colors"
+                className="w-10 h-10 bg-[var(--bg-zinc-800)] rounded-full flex items-center justify-center hover:bg-[var(--primary)] hover:text-[var(--button-text-primary)] transition-colors"
               >
                 <Facebook className="w-5 h-5" />
               </a>
             </div>
 
-            <p className="text-gray-400 text-sm">Motor & Mechanix © 2023</p>
+            <p className="text-[var(--text-muted)] text-sm">
+              Motor & Mechanix © 2023
+            </p>
           </div>
 
           {/* Center Column - Navigation */}
@@ -262,31 +264,31 @@ export default function FooterSection() {
             <nav className="space-y-4">
               <a
                 href="#"
-                className="block text-lg hover:text-yellow-400 transition-colors"
+                className="block text-lg hover:text-[var(--primary)] transition-colors"
               >
                 Our Workshop
               </a>
               <a
                 href="#"
-                className="block text-lg hover:text-yellow-400 transition-colors"
+                className="block text-lg hover:text-[var(--primary)] transition-colors"
               >
                 Our Services
               </a>
               <a
                 href="#"
-                className="block text-lg hover:text-yellow-400 transition-colors"
+                className="block text-lg hover:text-[var(--primary)] transition-colors"
               >
                 Brands
               </a>
               <a
                 href="#"
-                className="block text-lg hover:text-yellow-400 transition-colors"
+                className="block text-lg hover:text-[var(--primary)] transition-colors"
               >
                 Why us
               </a>
               <a
                 href="#"
-                className="block text-lg hover:text-yellow-400 transition-colors"
+                className="block text-lg hover:text-[var(--primary)] transition-colors"
               >
                 Contact us
               </a>
@@ -295,32 +297,34 @@ export default function FooterSection() {
 
           {/* Right Column - Contact */}
           <div ref={contactRef} className="space-y-6">
-            <h3 className="text-white font-semibold text-lg">CONTACT US</h3>
+            <h3 className="text-[var(--text-primary)] font-semibold text-lg">
+              CONTACT US
+            </h3>
 
             <div className="space-y-4">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-yellow-400 mt-1 flex-shrink-0" />
-                <p className="text-gray-300 leading-relaxed">
+                <MapPin className="w-5 h-5 text-[var(--primary)] mt-1 flex-shrink-0" />
+                <p className="text-[var(--text-secondary)] leading-relaxed">
                   Plot no A110, Khasra 120, Near Kajaria Tiles Showroom, Next to
                   14th Avenue Gaur City-2, Noida Extension.
                 </p>
               </div>
 
               <div className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-yellow-400" />
+                <Phone className="w-5 h-5 text-[var(--primary)]" />
                 <a
                   href="tel:8383838300"
-                  className="text-gray-300 hover:text-yellow-400 transition-colors"
+                  className="text-[var(--text-secondary)] hover:text-[var(--primary)] transition-colors"
                 >
                   8383838300
                 </a>
               </div>
 
               <div className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-yellow-400" />
+                <Mail className="w-5 h-5 text-[var(--primary)]" />
                 <a
                   href="mailto:contact@motorandmechanix.com"
-                  className="text-gray-300 hover:text-yellow-400 transition-colors"
+                  className="text-[var(--text-secondary)] hover:text-[var(--primary)] transition-colors"
                 >
                   contact@motorandmechanix.com
                 </a>
@@ -329,10 +333,10 @@ export default function FooterSection() {
 
             {/* Logo */}
             <div ref={logoRef} className="flex justify-end mt-8">
-              <div className="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center">
-                <div className="w-8 h-8 border-2 border-black rounded-full relative">
-                  <div className="absolute inset-1 bg-black rounded-full"></div>
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-2 h-2 bg-yellow-400 rounded-full"></div>
+              <div className="w-16 h-16 bg-[var(--primary)] rounded-full flex items-center justify-center">
+                <div className="w-8 h-8 border-2 border-[var(--button-text-primary)] rounded-full relative">
+                  <div className="absolute inset-1 bg-[var(--button-text-primary)] rounded-full"></div>
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-2 h-2 bg-[var(--primary)] rounded-full"></div>
                 </div>
               </div>
             </div>

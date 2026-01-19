@@ -71,33 +71,33 @@ export default function FAQSection() {
   return (
     <div
       ref={sectionRef}
-      className="w-full bg-black py-16 md:py-24 px-4 transition-all duration-300"
+      className="w-full bg-[var(--bg-primary)] py-16 md:py-24 px-4 transition-all duration-300"
     >
       <div className="max-w-4xl mx-auto">
         {/* Title */}
         <div ref={titleRef} className="text-center mb-12">
-          <p className="text-indigo-600 font-semibold mb-2">FAQ</p>
-          <h2 className="text-4xl md:text-5xl font-bold">
+          <p className="text-[var(--secondary)] font-semibold mb-2">FAQ</p>
+          <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-primary)]">
             Frequently Asked Questions
           </h2>
         </div>
 
         {/* FAQ Items */}
-        <div className="space-y-4 text-black transition-all duration-300">
+        <div className="space-y-4 transition-all duration-300">
           {faqItems.map((item) => (
             <div
               key={item.id}
-              className=" bg-white rounded-lg border border-gray-200 overflow-hidden transition-all duration-300"
+              className="bg-[var(--bg-zinc-900)] rounded-lg border border-[var(--border-zinc-700)] overflow-hidden transition-all duration-300"
             >
               <button
                 onClick={() => toggleExpand(item.id)}
-                className="w-full px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors duration-300 faq-item"
+                className="w-full px-6 py-4 flex items-center justify-between hover:bg-[var(--bg-zinc-800)] transition-colors duration-300 faq-item"
               >
-                <span className="text-lg font-semibold text-left">
+                <span className="text-lg font-semibold text-left text-[var(--text-primary)]">
                   {item.question}
                 </span>
                 <span
-                  className={`text-2xl text-indigo-600 transition-transform duration-300 ${
+                  className={`text-2xl text-[var(--secondary)] transition-transform duration-300 ${
                     expandedId === item.id ? "rotate-45" : ""
                   }`}
                 >
@@ -107,8 +107,10 @@ export default function FAQSection() {
 
               {/* Expandable Answer */}
               {expandedId === item.id && (
-                <div className="px-6 py-4 bg-gray-50 border-t border-gray-200 transition-all duration-300">
-                  <p className=" text-black leading-relaxed">{item.answer}</p>
+                <div className="px-6 py-4 bg-[var(--bg-zinc-800)] border-t border-[var(--border-zinc-700)] transition-all duration-300">
+                  <p className="text-[var(--text-secondary)] leading-relaxed">
+                    {item.answer}
+                  </p>
                 </div>
               )}
             </div>

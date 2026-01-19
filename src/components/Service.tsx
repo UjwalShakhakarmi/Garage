@@ -11,13 +11,15 @@ const serviceItems = [
     icon: Award,
     title: "100% Customer",
     description: "Satisfaction",
-    className: "lg:col-start-3 lg:row-start-4 lg:row-span-3 bg-[#1d1d1d]",
+    className:
+      "lg:col-start-3 lg:row-start-4 lg:row-span-3 bg-[var(--bg-zinc-800)]",
   },
   {
     icon: Settings,
     title: "Skilled, Trained",
     description: "Technicians",
-    className: "lg:col-start-4 lg:row-span-3 row-start-5 bg-[#1d1d1d]",
+    className:
+      "lg:col-start-4 lg:row-span-3 row-start-5 bg-[var(--bg-zinc-800)]",
   },
   {
     icon: ThumbsUp,
@@ -35,7 +37,7 @@ const serviceItems = [
     icon: User,
     title: "An Easy Servicing",
     description: "Experience",
-    className: "lg:col-start-5 lg:row-span-3 bg-[#1d1d1d]",
+    className: "lg:col-start-5 lg:row-span-3 bg-[var(--bg-zinc-800)]",
   },
 ];
 
@@ -145,11 +147,14 @@ const ServiceDiv = ({
   return (
     <div className="flex flex-col text-left space-y-8">
       <div className="lg:w-16 lg:h-16 w-8 h-8 bg-[var(--primary)] rounded-full flex items-center justify-center">
-        <Icon className="lg:w-10 lg:h-10 text-black" strokeWidth={1.2} />
+        <Icon
+          className="lg:w-10 lg:h-10 text-[var(--button-text-primary)]"
+          strokeWidth={1.2}
+        />
       </div>
       <div>
-        <h4 className="text-white lg:text-xl">{title}</h4>
-        <p className="text-white  lg:text-xl">{description}</p>
+        <h4 className="text-[var(--text-primary)] lg:text-xl">{title}</h4>
+        <p className="text-[var(--text-primary)]  lg:text-xl">{description}</p>
       </div>
     </div>
   );

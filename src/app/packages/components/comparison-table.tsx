@@ -36,22 +36,24 @@ export default function ComparisonTable() {
 
   return (
     <div className="mt-16">
-      <h2 className="text-2xl font-bold text-gray-900 mb-8">Overview</h2>
+      <h2 className="text-2xl font-bold text-[var(--text-primary)] mb-8">
+        Overview
+      </h2>
 
       <div className="overflow-x-auto">
         <table className="w-full">
           <thead>
-            <tr className="border-b border-gray-200">
-              <th className="text-left py-4 px-6 font-semibold text-gray-900">
+            <tr className="border-b border-[var(--border-zinc-700)]">
+              <th className="text-left py-4 px-6 font-semibold text-[var(--text-primary)]">
                 Features
               </th>
-              <th className="text-center py-4 px-6 font-semibold text-gray-900">
+              <th className="text-center py-4 px-6 font-semibold text-[var(--text-primary)]">
                 Bike Premium
               </th>
-              <th className="text-center py-4 px-6 font-semibold text-gray-900">
+              <th className="text-center py-4 px-6 font-semibold text-[var(--text-primary)]">
                 Bike Pro
               </th>
-              <th className="text-center py-4 px-6 font-semibold text-gray-900">
+              <th className="text-center py-4 px-6 font-semibold text-[var(--text-primary)]">
                 Bike Basic
               </th>
             </tr>
@@ -60,17 +62,17 @@ export default function ComparisonTable() {
             {features.map((feature, index) => (
               <tr
                 key={index}
-                className="table-row border-b border-gray-100 hover:bg-gray-50 transition-colors"
+                className="table-row border-b border-[var(--border-zinc-700)] hover:bg-[var(--bg-zinc-800)] transition-colors"
               >
-                <td className="py-4 px-6 text-gray-700 font-medium">
+                <td className="py-4 px-6 text-[var(--text-secondary)] font-medium">
                   {feature.name}
                 </td>
-                <td className="py-4 px-6 text-center text-gray-900">
+                <td className="py-4 px-6 text-center text-[var(--text-primary)]">
                   {typeof feature.premium === "boolean" ? (
                     feature.premium ? (
-                      <span className="inline-flex items-center justify-center w-6 h-6 bg-indigo-600 rounded-full">
+                      <span className="inline-flex items-center justify-center w-6 h-6 bg-[var(--secondary)] rounded-full">
                         <svg
-                          className="w-4 h-4 text-white"
+                          className="w-4 h-4 text-[var(--button-text-secondary)]"
                           fill="currentColor"
                           viewBox="0 0 20 20"
                         >
@@ -82,18 +84,18 @@ export default function ComparisonTable() {
                         </svg>
                       </span>
                     ) : (
-                      <span className="text-red-500 text-xl">✕</span>
+                      <span className="text-[var(--error)] text-xl">✕</span>
                     )
                   ) : (
                     feature.premium
                   )}
                 </td>
-                <td className="py-4 px-6 text-center text-gray-900">
+                <td className="py-4 px-6 text-center text-[var(--text-primary)]">
                   {typeof feature.pro === "boolean" ? (
                     feature.pro ? (
-                      <span className="inline-flex items-center justify-center w-6 h-6 bg-indigo-600 rounded-full">
+                      <span className="inline-flex items-center justify-center w-6 h-6 bg-[var(--secondary)] rounded-full">
                         <svg
-                          className="w-4 h-4 text-white"
+                          className="w-4 h-4 text-[var(--button-text-secondary)]"
                           fill="currentColor"
                           viewBox="0 0 20 20"
                         >
@@ -105,18 +107,18 @@ export default function ComparisonTable() {
                         </svg>
                       </span>
                     ) : (
-                      <span className="text-red-500 text-xl">✕</span>
+                      <span className="text-[var(--error)] text-xl">✕</span>
                     )
                   ) : (
                     feature.pro
                   )}
                 </td>
-                <td className="py-4 px-6 text-center text-gray-900">
+                <td className="py-4 px-6 text-center text-[var(--text-primary)]">
                   {typeof feature.basic === "boolean" ? (
                     feature.basic ? (
-                      <span className="inline-flex items-center justify-center w-6 h-6 bg-indigo-600 rounded-full">
+                      <span className="inline-flex items-center justify-center w-6 h-6 bg-[var(--secondary)] rounded-full">
                         <svg
-                          className="w-4 h-4 text-white"
+                          className="w-4 h-4 text-[var(--button-text-secondary)]"
                           fill="currentColor"
                           viewBox="0 0 20 20"
                         >

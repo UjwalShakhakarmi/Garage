@@ -43,7 +43,7 @@ export default function StorySection() {
   return (
     <div
       ref={sectionRef}
-      className="relative w-full overflow-hidden min-h-screen bg-black"
+      className="relative w-full overflow-hidden min-h-screen bg-[var(--bg-primary)]"
     >
       {/* Background Image with Overlay */}
       <div
@@ -60,12 +60,15 @@ export default function StorySection() {
       {/* Content */}
       <div className="relative z-10 px-8 md:px-16 py-20 md:py-32 max-w-3xl">
         <div ref={headingRef}>
-          <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
+          <h2 className="text-5xl md:text-7xl font-bold text-[var(--text-primary)] mb-8 leading-tight">
             Glimpse of <br /> Our Story
           </h2>
         </div>
 
-        <div ref={textRef} className="text-gray-200 text-lg leading-relaxed">
+        <div
+          ref={textRef}
+          className="text-[var(--text-secondary)] text-lg leading-relaxed"
+        >
           <p>
             In 2015, ReadyAssist was ideated as an accidental emergency
             assistance company by our founder, Vimal Singh SV, after losing a
@@ -80,7 +83,7 @@ export default function StorySection() {
 
         {/* Yellow accent text */}
         <div className="mt-12">
-          <p className="text-yellow-400 font-semibold tracking-widest text-sm">
+          <p className="text-[var(--primary)] font-semibold tracking-widest text-sm">
             SIT AND RELAX
           </p>
         </div>

@@ -10,15 +10,15 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-[var(--primary)] text-[var(--bg-primary)] hover:bg-[var(--primary-hover)] focus-visible:ring-[var(--primary)]",
+          "bg-[var(--primary)] text-[var(--button-text-primary)] hover:bg-[var(--primary-hover)] focus-visible:ring-[var(--primary)]",
         secondary:
-          "bg-[var(--secondary)] text-[var(--text-primary)] hover:bg-[var(--secondary-hover)] focus-visible:ring-[var(--secondary)]",
+          "bg-[var(--secondary)] text-[var(--button-text-secondary)] hover:bg-[var(--secondary-hover)] focus-visible:ring-[var(--secondary)]",
         destructive:
-          "bg-[var(--error)] text-[var(--text-primary)] hover:opacity-90 focus-visible:ring-[var(--error)]",
+          "bg-[var(--error)] text-white hover:opacity-90 focus-visible:ring-[var(--error)]",
         outline:
-          "border border-[var(--border-zinc-700)] bg-transparent hover:bg-[var(--bg-zinc-800)] hover:text-[var(--text-primary)] focus-visible:ring-[var(--primary)]",
+          "border border-[var(--border-zinc-700)] bg-transparent text-[var(--text-primary)] hover:bg-[var(--bg-zinc-800)] hover:text-[var(--text-primary)] focus-visible:ring-[var(--primary)]",
         ghost:
-          "hover:bg-[var(--bg-zinc-800)] hover:text-[var(--text-primary)] focus-visible:ring-[var(--primary)]",
+          "text-[var(--text-primary)] hover:bg-[var(--bg-zinc-800)] hover:text-[var(--text-primary)] focus-visible:ring-[var(--primary)]",
         link: "text-[var(--primary)] underline-offset-4 hover:underline",
       },
       size: {

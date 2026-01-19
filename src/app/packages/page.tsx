@@ -46,7 +46,10 @@ export default function Home() {
   }, []);
 
   return (
-    <div ref={containerRef} className="min-h-screen bg-background mt-24">
+    <div
+      ref={containerRef}
+      className="min-h-screen bg-[var(--bg-primary)] mt-24"
+    >
       <div className="flex">
         {/* Sidebar */}
         <Sidebar />
@@ -55,7 +58,7 @@ export default function Home() {
         <div className="flex-1 p-8 md:p-12">
           {/* Title Section */}
           <div ref={titleRef} className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-2">
+            <h1 className="text-4xl md:text-5xl font-bold mb-2 text-[var(--text-primary)]">
               Choose Your <br /> Perfect Plan{" "}
               <span className="text-2xl">🚲</span>
             </h1>

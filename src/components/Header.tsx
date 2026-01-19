@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Phone } from "lucide-react";
 import { useWindowScroll } from "react-use";
+import { ThemeToggle } from "@/components/custom/ThemeToggle";
 
 export default function Header() {
   const navRef = useRef<HTMLElement>(null);
@@ -41,45 +42,39 @@ export default function Header() {
 
         {/* Navigation */}
         <nav className="hidden lg:flex items-center gap-8 text-white/90 text-md font-normal">
-          <a
-            href="/service"
-            className="hover:text-yellow-400 transition-colors"
-          >
+          <a href="/service" className=" transition-colors">
             SERVICES
           </a>
-          <a
-            href="/products"
-            className="hover:text-yellow-400 transition-colors"
-          >
+          <a href="/products" className=" transition-colors">
             PRODUCTS
           </a>
-          <a
-            href="/packages"
-            className="hover:text-yellow-400 transition-colors"
-          >
+          <a href="/packages" className=" transition-colors">
             PACKAGES
           </a>
-          <a href="/why-us" className="hover:text-yellow-400 transition-colors">
+          <a href="/why-us" className=" transition-colors">
             WHY US
           </a>
-          <a
-            href="/contact"
-            className="hover:text-yellow-400 transition-colors"
-          >
+          <a href="/contact" className=" transition-colors">
             CONTACT US
           </a>
         </nav>
 
-        {/* CTA Button */}
-        <button
-          type="button"
-          aria-label="Schedule a pickup"
-          className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-black font-normal px-6 py-2 rounded-full flex items-center gap-2"
-        >
-          <Phone className="w-4 h-4" />
-          <span className="hidden lg:inline">Schedule A Pickup</span>
-          <span className="lg:hidden">Call</span>
-        </button>
+        {/* Actions */}
+        <div className="flex items-center gap-2">
+          {/* Theme Toggle */}
+          <ThemeToggle className="text-[var(--text-primary)] hover:text-[var(--primary)]" />
+
+          {/* CTA Button */}
+          <button
+            type="button"
+            aria-label="Schedule a pickup"
+            className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-black font-normal px-6 py-2 rounded-full flex items-center gap-2"
+          >
+            <Phone className="w-4 h-4" />
+            <span className="hidden lg:inline">Schedule A Pickup</span>
+            <span className="lg:hidden">Call</span>
+          </button>
+        </div>
       </div>
     </header>
   );

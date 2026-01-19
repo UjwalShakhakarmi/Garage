@@ -7,7 +7,7 @@ import ContactSection from "./components/contact-section";
 
 const Aboutus = () => {
   return (
-    <div className="bg-black">
+    <div className="bg-[var(--bg-primary)]">
       <StorySection />
 
       <ImageSection />

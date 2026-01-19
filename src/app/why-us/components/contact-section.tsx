@@ -58,28 +58,28 @@ export default function ContactSection() {
       }}
     >
       {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/50" />
+      <div className="absolute inset-0 bg-[var(--bg-primary)]/50" />
 
       {/* Content */}
       <div
         ref={contentRef}
         className="relative z-10 h-full flex flex-col items-center justify-center px-4 text-center"
       >
-        <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+        <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-primary)] mb-4">
           Connect with our sales <br /> support team
         </h2>
 
-        <p className="text-gray-200 mb-2">
+        <p className="text-[var(--text-secondary)] mb-2">
           For any queries please give a missed call to{" "}
           <a
             href="tel:8197852852"
-            className="text-indigo-400 hover:text-indigo-300 font-semibold"
+            className="text-[var(--secondary)] hover:text-[var(--secondary-light)] font-semibold"
           >
             8197.852.852
           </a>
         </p>
 
-        <p className="text-gray-300 mb-8 max-w-2xl">
+        <p className="text-[var(--text-secondary)] mb-8 max-w-2xl">
           Please share your mobile number, and we'll contact you to help you
           choose the ideal RSA plan that suits your requirements.
         </p>
@@ -94,12 +94,12 @@ export default function ContactSection() {
             placeholder="Mobile Number"
             value={phoneNumber}
             onChange={(e) => setPhoneNumber(e.target.value)}
-            className="flex-1 px-4 py-3 rounded-lg bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="flex-1 px-4 py-3 rounded-lg bg-[var(--bg-zinc-900)] text-[var(--text-primary)] placeholder-[var(--text-muted)] border border-[var(--border-zinc-700)] focus:outline-none focus:ring-2 focus:ring-[var(--secondary)]"
             required
           />
           <button
             type="submit"
-            className="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-semibold transition-colors flex items-center justify-center"
+            className="px-6 py-3 bg-[var(--secondary)] hover:bg-[var(--secondary-hover)] text-[var(--button-text-secondary)] rounded-lg font-semibold transition-colors flex items-center justify-center"
           >
             →
           </button>

@@ -73,7 +73,7 @@ export default function HomePage() {
   return (
     <div
       ref={heroRef}
-      className="min-h-screen bg-black relative overflow-hidden "
+      className="min-h-screen bg-[var(--bg-primary)] relative overflow-hidden "
     >
       {/* Background Image */}
       <div
@@ -83,7 +83,7 @@ export default function HomePage() {
         }}
       >
         {/* Dark overlay for better text readability */}
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-[var(--bg-primary)]/40" />
       </div>
 
       {/* Content */}
@@ -94,7 +94,7 @@ export default function HomePage() {
           <div className="max-w-4xl">
             <h1
               ref={titleRef}
-              className="text-6xl anton-regular font-light md:text-8xl lg:text-9xl  text-white leading-none tracking-tight mb-8"
+              className="text-6xl anton-regular font-light md:text-8xl lg:text-9xl text-[var(--text-primary)] leading-none tracking-tight mb-8"
             >
               <span className="block specialtext ">MULTI BRAND</span>
               <span className="block">BIKE SERVICE</span>
@@ -103,15 +103,15 @@ export default function HomePage() {
             {/* Service Categories */}
             <div
               ref={subtitleRef}
-              className="flex flex-wrap items-center gap-4 lg:gap-8 text-white/90 text-sm lg:text-base font-medium"
+              className="flex flex-wrap items-center gap-4 lg:gap-8 text-[var(--text-primary)]/90 text-sm lg:text-base font-medium"
             >
               <div className="flex items-center gap-2">
                 <span>EXTERIOR</span>
-                <span className="text-yellow-400">/</span>
+                <span className="text-[var(--primary)]">/</span>
               </div>
               <div className="flex items-center gap-2 font-bold">
                 <span>PERIODIC SERVICE</span>
-                <span className="text-yellow-400">/</span>
+                <span className="text-[var(--primary)]">/</span>
               </div>
               <div>
                 <span>INTERIOR</span>
@@ -122,8 +122,8 @@ export default function HomePage() {
           {/* Bottom CTA */}
           <div ref={ctaRef} className="mt-16 lg:mt-20">
             <button
-              size="lg"
-              className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-black font-normal px-8 py-4 rounded-full text-lg flex items-center gap-3 shadow-2xl hover:shadow-[color:var(--primary)/0.2] transition-all duration-300"
+              type="button"
+              className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--button-text-primary)] font-normal px-8 py-4 rounded-full text-lg flex items-center gap-3 shadow-2xl hover:shadow-[color:var(--primary)/0.2] transition-all duration-300"
             >
               <Phone className="w-5 h-5" />
               Schedule A Pickup

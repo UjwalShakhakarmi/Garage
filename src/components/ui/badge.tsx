@@ -9,11 +9,11 @@ const badgeVariants = cva(
     variants: {
       variant: {
         default:
-          "border-transparent bg-[var(--primary)] text-[var(--bg-primary)] hover:bg-[var(--primary-hover)]",
+          "border-transparent bg-[var(--primary)] text-[var(--button-text-primary)] hover:bg-[var(--primary-hover)]",
         secondary:
-          "border-transparent bg-[var(--secondary)] text-[var(--text-primary)] hover:bg-[var(--secondary-hover)]",
+          "border-transparent bg-[var(--secondary)] text-[var(--button-text-secondary)] hover:bg-[var(--secondary-hover)]",
         destructive:
-          "border-transparent bg-[var(--error)] text-[var(--text-primary)] hover:opacity-90",
+          "border-transparent bg-[var(--error)] text-white hover:opacity-90",
         outline: "border-[var(--border-zinc-700)] text-[var(--text-primary)]",
       },
     },

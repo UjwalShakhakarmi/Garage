@@ -9,7 +9,7 @@ type BentoCardProps = {
 };
 const VideoSection = () => {
   return (
-    <div className="py-12 bg-zinc-900">
+    <div className="py-12 bg-[var(--bg-zinc-900)]">
       <BentoTilt className="relative  h-[80rem] w-[90%] mx-auto overflow-hidden rounded-md md:h-[80vh]">
         <BentoCard
           src="videos/viddo.mov"
@@ -104,7 +104,7 @@ export const BentoCard = ({
       />
       <div className="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
         <div>
-          <h1 className="text-white text-2xl lg:text-7xl font-black tracking-wide anton-regular capitalize ">
+          <h1 className="text-[var(--text-primary)] text-2xl lg:text-7xl font-black tracking-wide anton-regular capitalize ">
             {title}
           </h1>
           {description && (

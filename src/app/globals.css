@@ -31,7 +31,9 @@
  * - bg-[var(--primary)] for Tailwind arbitrary values
  */
 
-:root {
+/* Dark Theme (Default) */
+:root,
+.dark {
   /* Brand Colors */
   --color-yellow: #ffcc00;
   --color-blue: #163db8;
@@ -77,6 +79,63 @@
   --warning: #f59e0b;
   --error: #ef4444;
   --info: #3b82f6;
+
+  /* Button text colors - for contrast */
+  --button-text-primary: #0a0a0a; /* Dark text for yellow button */
+  --button-text-secondary: #ffffff; /* White text for blue button */
+}
+
+/* Light Theme */
+.light {
+  /* Brand Colors (same) */
+  --color-yellow: #ffcc00;
+  --color-blue: #163db8;
+  --color-white: #ffffff;
+  --color-dark: #0a0a0a;
+
+  /* Primary Theme Colors */
+  --primary: #e6b200;
+  --primary-hover: #d4a000;
+  --primary-light: #ffcc00;
+  --primary-accent: #f4d03f;
+
+  /* Secondary Colors */
+  --secondary: #1e4ed8;
+  --secondary-hover: #163db8;
+  --secondary-dark: #0f2f7a;
+  --secondary-light: #3b82f6;
+
+  /* Background Colors - Light theme uses light backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-zinc-900: #f3f4f6;
+  --bg-zinc-800: #e5e7eb;
+  --bg-gray-800: #f9fafb;
+
+  /* Text Colors - Light theme uses dark text */
+  --text-primary: #0a0a0a;
+  --text-secondary: rgba(10, 10, 10, 0.7);
+  --text-muted: #6b7280;
+  --text-neutral-600: #9ca3af;
+  --text-gray-300: #374151;
+
+  /* Border Colors - Lighter borders for light theme */
+  --border-zinc-700: #d1d5db;
+  --border-gray-700: #e5e7eb;
+
+  /* Accent Colors */
+  --accent-blue-50: #dbeafe;
+  --accent-yellow-300: #fde047;
+
+  /* State Colors */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --info: #3b82f6;
+
+  /* Button text colors - for contrast */
+  --button-text-primary: #0a0a0a; /* Dark text for yellow button */
+  --button-text-secondary: #ffffff; /* White text for blue button */
 }
 
 html,
@@ -84,16 +143,32 @@ body,
 #root {
   height: 100%;
 }
+
 body {
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark theme body */
+.dark body {
   background: linear-gradient(
     180deg,
     rgba(10, 10, 10, 1) 0%,
     rgba(15, 15, 16, 1) 60%
   );
   color: var(--color-white);
-  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
-  font-style: normal;
-  font-weight: 400;
+}
+
+/* Light theme body */
+.light body {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(249, 250, 251, 1) 60%
+  );
+  color: var(--color-dark);
 }
 
 /* CTA helper */
@@ -114,7 +189,7 @@ body {
 
 @layer utilities {
   .floating-nav {
-    @apply bg-black;
+    @apply bg-[var(--bg-primary)];
   }
 }
 .anton-regular {
