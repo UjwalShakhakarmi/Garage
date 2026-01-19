@@ -111,7 +111,7 @@ export default function AppDownloadSection() {
         <div ref={contentRef} className="space-y-8 col-span-3">
           <h2
             ref={headingRef}
-            className="text-balance text-3xl font-bold leading-tight text-foreground md:text-4xl lg:text-5xl"
+            className="text-balance text-3xl font-light leading-tight text-foreground md:text-4xl lg:text-5xl"
           >
             Download ReadyAssist SuperApp
           </h2>
@@ -167,7 +167,7 @@ export default function AppDownloadSection() {
               />
             </div>
             <div className="space-y-2">
-              <p className="text-sm font-bold text-foreground">
+              <p className="text-sm font-light text-foreground">
                 SCAN QR CODE <span className="font-normal">TO DOWNLOAD</span>
               </p>
               <p className="text-sm text-foreground/70">

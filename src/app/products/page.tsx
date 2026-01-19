@@ -34,7 +34,7 @@ export default function ProductsPage() {
     // Filter by price range
     result = result.filter(
       (p) =>
-        p.price >= filters.priceRange[0] && p.price <= filters.priceRange[1]
+        p.price >= filters.priceRange[0] && p.price <= filters.priceRange[1],
     );
 
     // Filter by search query
@@ -44,7 +44,7 @@ export default function ProductsPage() {
         (p) =>
           p.name.toLowerCase().includes(query) ||
           p.description.toLowerCase().includes(query) ||
-          p.category.toLowerCase().includes(query)
+          p.category.toLowerCase().includes(query),
       );
     }
 
@@ -100,7 +100,7 @@ export default function ProductsPage() {
         <div className="container mx-auto px-4 py-16 lg:py-24">
           <div className="max-w-3xl">
             <Badge className="mb-4">Our Services</Badge>
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+            <h1 className="text-4xl lg:text-6xl font-normal mb-6">
               Premium Auto
               <span className="text-[var(--primary)]"> Services & Parts</span>
             </h1>
@@ -196,7 +196,7 @@ export default function ProductsPage() {
                   "gap-6",
                   view === "grid"
                     ? "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3"
-                    : "flex flex-col"
+                    : "flex flex-col",
                 )}
               >
                 {filteredProducts.map((product) => (

@@ -31,7 +31,7 @@ export default function Header() {
         {/* Logo */}
         <div className="flex items-center gap-4">
           <div className="text-white">
-            <h1 className="text-xl lg:text-2xl font-bold tracking-wider">
+            <h1 className="text-xl lg:text-2xl font-light tracking-wider">
               MOTOR
             </h1>
             <p className="text-sm lg:text-base font-light tracking-widest">

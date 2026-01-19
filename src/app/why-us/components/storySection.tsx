@@ -60,7 +60,7 @@ export default function StorySection() {
       {/* Content */}
       <div className="relative z-10 px-8 md:px-16 py-20 md:py-32 max-w-3xl">
         <div ref={headingRef}>
-          <h2 className="text-5xl md:text-7xl font-bold text-[var(--text-primary)] mb-8 leading-tight">
+          <h2 className="text-5xl md:text-7xl font-light text-[var(--text-primary)] mb-8 leading-tight">
             Glimpse of <br /> Our Story
           </h2>
         </div>

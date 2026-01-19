@@ -77,7 +77,7 @@ export default function FAQSection() {
         {/* Title */}
         <div ref={titleRef} className="text-center mb-12">
           <p className="text-[var(--secondary)] font-semibold mb-2">FAQ</p>
-          <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-primary)]">
+          <h2 className="text-4xl md:text-5xl font-light text-[var(--text-primary)]">
             Frequently Asked Questions
           </h2>
         </div>

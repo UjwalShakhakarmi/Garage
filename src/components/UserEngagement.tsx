@@ -14,7 +14,7 @@ export default function UserEngagement() {
       element: HTMLElement | null,
       endValue: number,
       suffix: string,
-      decimals = 0
+      decimals = 0,
     ) => {
       if (!element) return;
 
@@ -51,7 +51,7 @@ export default function UserEngagement() {
             </div>
             <div
               ref={vehiclesRef}
-              className="text-5xl md:text-6xl font-bold mb-2"
+              className="text-5xl md:text-6xl font-light mb-2"
             >
               0.0M+
             </div>
@@ -79,7 +79,7 @@ export default function UserEngagement() {
             </div>
             <div
               ref={pincodesRef}
-              className="text-5xl md:text-6xl font-bold mb-2"
+              className="text-5xl md:text-6xl font-light mb-2"
             >
               0K+
             </div>
@@ -93,7 +93,7 @@ export default function UserEngagement() {
             </div>
             <div
               ref={providersRef}
-              className="text-5xl md:text-6xl font-bold mb-2"
+              className="text-5xl md:text-6xl font-light mb-2"
             >
               0K+
             </div>
@@ -105,7 +105,10 @@ export default function UserEngagement() {
             <div className="mb-4">
               <Users className="w-12 h-12" strokeWidth={1.5} />
             </div>
-            <div ref={usersRef} className="text-5xl md:text-6xl font-bold mb-2">
+            <div
+              ref={usersRef}
+              className="text-5xl md:text-6xl font-light mb-2"
+            >
               0.0M+
             </div>
             <div className="text-neutral-600 text-lg">Subscribed Users</div>

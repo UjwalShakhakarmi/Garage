@@ -50,7 +50,7 @@ export default function ProductDetailPage() {
 
   const discount = product.originalPrice
     ? Math.round(
-        ((product.originalPrice - product.price) / product.originalPrice) * 100
+        ((product.originalPrice - product.price) / product.originalPrice) * 100,
       )
     : 0;
 
@@ -111,7 +111,7 @@ export default function ProductDetailPage() {
 
             {/* Title */}
             <div>
-              <h1 className="text-4xl font-bold mb-3">{product.name}</h1>
+              <h1 className="text-4xl font-light mb-3">{product.name}</h1>
               <p className="text-lg text-[var(--text-secondary)]">
                 {product.description}
               </p>
@@ -129,7 +129,7 @@ export default function ProductDetailPage() {
                           "w-5 h-5",
                           i < Math.floor(product.rating!)
                             ? "fill-[var(--primary)] text-[var(--primary)]"
-                            : "text-[var(--text-muted)]"
+                            : "text-[var(--text-muted)]",
                         )}
                       />
                     ))}
@@ -152,7 +152,7 @@ export default function ProductDetailPage() {
             {/* Price */}
             <div className="flex items-end gap-4 py-4 border-y border-[var(--border-zinc-700)]">
               <div className="flex items-baseline gap-3">
-                <span className="text-5xl font-bold text-[var(--primary)]">
+                <span className="text-5xl font-light text-[var(--primary)]">
                   ${product.price.toFixed(2)}
                 </span>
                 {product.originalPrice && (
@@ -227,7 +227,7 @@ export default function ProductDetailPage() {
                 variant="outline"
                 onClick={() => setIsFavorite(!isFavorite)}
                 className={cn(
-                  isFavorite && "border-[var(--error)] text-[var(--error)]"
+                  isFavorite && "border-[var(--error)] text-[var(--error)]",
                 )}
               >
                 <Heart
@@ -299,7 +299,7 @@ export default function ProductDetailPage() {
                     "pb-4 px-2 font-medium transition-colors relative",
                     selectedTab === tab.id
                       ? "text-[var(--primary)]"
-                      : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                      : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]",
                   )}
                 >
                   {tab.label}

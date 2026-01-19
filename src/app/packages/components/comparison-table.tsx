@@ -36,7 +36,7 @@ export default function ComparisonTable() {
 
   return (
     <div className="mt-16">
-      <h2 className="text-2xl font-bold text-[var(--text-primary)] mb-8">
+      <h2 className="text-2xl font-light text-[var(--text-primary)] mb-8">
         Overview
       </h2>
 

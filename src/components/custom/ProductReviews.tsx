@@ -74,7 +74,7 @@ export function ProductReviews({
   className,
 }: ProductReviewsProps) {
   const [selectedFilter, setSelectedFilter] = React.useState<"all" | number>(
-    "all"
+    "all",
   );
 
   const ratingDistribution = [
@@ -102,7 +102,7 @@ export function ProductReviews({
             {/* Overall Rating */}
             <div className="flex flex-col items-center justify-center text-center space-y-4">
               <div>
-                <div className="text-6xl font-bold text-[var(--primary)]">
+                <div className="text-6xl font-light text-[var(--primary)]">
                   {averageRating}
                 </div>
                 <div className="flex items-center justify-center gap-1 mt-2">
@@ -113,7 +113,7 @@ export function ProductReviews({
                         "w-5 h-5",
                         i < Math.floor(averageRating)
                           ? "fill-[var(--primary)] text-[var(--primary)]"
-                          : "text-[var(--text-muted)]"
+                          : "text-[var(--text-muted)]",
                       )}
                     />
                   ))}
@@ -138,7 +138,7 @@ export function ProductReviews({
                     "w-full flex items-center gap-3 p-2 rounded-lg transition-colors",
                     selectedFilter === item.stars
                       ? "bg-[var(--bg-zinc-800)]"
-                      : "hover:bg-[var(--bg-zinc-900)]"
+                      : "hover:bg-[var(--bg-zinc-900)]",
                   )}
                 >
                   <div className="flex items-center gap-1 min-w-[80px]">
@@ -190,7 +190,7 @@ export function ProductReviews({
               <div className="flex items-start justify-between gap-4 mb-4">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
-                    <div className="w-10 h-10 rounded-full bg-[var(--primary)] flex items-center justify-center text-[var(--bg-primary)] font-bold">
+                    <div className="w-10 h-10 rounded-full bg-[var(--primary)] flex items-center justify-center text-[var(--bg-primary)] font-light">
                       {review.author.charAt(0)}
                     </div>
                     <div>
@@ -220,7 +220,7 @@ export function ProductReviews({
                         "w-4 h-4",
                         i < review.rating
                           ? "fill-[var(--primary)] text-[var(--primary)]"
-                          : "text-[var(--text-muted)]"
+                          : "text-[var(--text-muted)]",
                       )}
                     />
                   ))}

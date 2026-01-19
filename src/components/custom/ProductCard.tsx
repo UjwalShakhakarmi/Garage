@@ -28,7 +28,7 @@ export function ProductCard({
   const [isHovered, setIsHovered] = React.useState(false);
   const discount = product.originalPrice
     ? Math.round(
-        ((product.originalPrice - product.price) / product.originalPrice) * 100
+        ((product.originalPrice - product.price) / product.originalPrice) * 100,
       )
     : 0;
 
@@ -50,7 +50,7 @@ export function ProductCard({
     <Card
       className={cn(
         "group relative overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-[var(--primary)]/10 hover:border-[var(--primary)]/30 cursor-pointer",
-        className
+        className,
       )}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -77,7 +77,7 @@ export function ProductCard({
             "w-4 h-4 transition-colors",
             isFavorite
               ? "fill-[var(--error)] text-[var(--error)]"
-              : "text-[var(--text-secondary)]"
+              : "text-[var(--text-secondary)]",
           )}
         />
       </button>
@@ -87,7 +87,7 @@ export function ProductCard({
         <div
           className={cn(
             "absolute inset-0 bg-gradient-to-br from-[var(--primary)]/10 to-transparent transition-opacity duration-300",
-            isHovered ? "opacity-100" : "opacity-0"
+            isHovered ? "opacity-100" : "opacity-0",
           )}
         />
         {/* Placeholder for product image */}
@@ -149,7 +149,7 @@ export function ProductCard({
         {/* Price */}
         <div className="flex flex-col">
           <div className="flex items-center gap-2">
-            <span className="text-2xl font-bold text-[var(--primary)]">
+            <span className="text-2xl font-light text-[var(--primary)]">
               ${product.price.toFixed(2)}
             </span>
             {product.originalPrice && (

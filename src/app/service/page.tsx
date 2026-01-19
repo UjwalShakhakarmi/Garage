@@ -7,7 +7,7 @@ export default function ServiceSection() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ">
           <div className="space-y-8">
-            <h2 className="text-5xl md:text-6xl font-semibold leading-tight text-balance">
+            <h2 className="text-5xl md:text-6xl font-normal leading-tight text-balance">
               24/7 Flat Tyre Repair Service
             </h2>
 
@@ -34,7 +34,7 @@ export default function ServiceSection() {
         </div>
 
         <div className="text-center space-y-6 max-w-4xl mx-auto mb-24">
-          <h3 className="text-4xl md:text-5xl font-bold">How do we do it?</h3>
+          <h3 className="text-4xl md:text-5xl font-light">How do we do it?</h3>
           <p className="text-white text-lg leading-relaxed">
             Experience hassle-free bike & car flat tire puncture repair
             assistance with us! Our expert technicians swiftly respond to your
@@ -128,7 +128,7 @@ export default function ServiceSection() {
 
           {/* Right: Content */}
           <div className="space-y-6">
-            <h3 className="text-4xl md:text-5xl font-bold leading-tight text-balance mb-4">
+            <h3 className="text-4xl md:text-5xl font-light leading-tight text-balance mb-4">
               Car & Bike Puncture Repair Service
             </h3>
             <div className="space-y-4 text-white text-base leading-relaxed">
@@ -158,7 +158,7 @@ export default function ServiceSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
           {/* Left: Photo */}
           <div className="space-y-6">
-            <h3 className="text-4xl md:text-5xl font-bold leading-tight text-balance">
+            <h3 className="text-4xl md:text-5xl font-light leading-tight text-balance">
               Car & Bike Puncture Repair Service
             </h3>
             <div className="space-y-4 text-white text-base leading-relaxed">

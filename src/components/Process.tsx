@@ -34,7 +34,7 @@ const Process = memo(() => {
 
           <div className="grid lg:grid-cols-2 gap-12 items-start mb-16">
             <div>
-              <h3 className="text-white text-3xl lg:text-4xl font-bold leading-tight mb-6">
+              <h3 className="text-white text-3xl lg:text-4xl font-light leading-tight mb-6">
                 Streamlined{" "}
                 <span className="bg-[var(--primary)] text-black px-2 py-1 inline-block">
                   steps
@@ -54,7 +54,7 @@ const Process = memo(() => {
               {/* Desktop/Tablet mockup */}
               <div className="bg-zinc-800 rounded-2xl p-6 shadow-2xl">
                 <div className="bg-black rounded-lg p-8 text-center">
-                  <h4 className="text-white text-2xl font-bold mb-4">
+                  <h4 className="text-white text-2xl font-light mb-4">
                     REPAIR AND SERVICE
                   </h4>
                   <button className="bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-black font-semibold px-8 py-3 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
@@ -74,7 +74,7 @@ const Process = memo(() => {
                       <IconComponent className="w-8 h-8 text-black" />
                     </div>
                     <div>
-                      <h4 className="text-white text-xl font-bold mb-2">
+                      <h4 className="text-white text-xl font-light mb-2">
                         {step.title}
                       </h4>
                       <p className="text-white/70 text-base leading-relaxed">

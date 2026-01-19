@@ -65,7 +65,7 @@ export default function ContactSection() {
         ref={contentRef}
         className="relative z-10 h-full flex flex-col items-center justify-center px-4 text-center"
       >
-        <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-primary)] mb-4">
+        <h2 className="text-4xl md:text-5xl font-light text-[var(--text-primary)] mb-4">
           Connect with our sales <br /> support team
         </h2>
 

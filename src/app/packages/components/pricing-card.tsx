@@ -69,7 +69,7 @@ export default function PricingCard({
 
       {/* Content */}
       <div className="p-8">
-        <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-4">
+        <h3 className="text-2xl font-light text-[var(--text-primary)] mb-4">
           {title}
         </h3>
 
@@ -78,7 +78,7 @@ export default function PricingCard({
         </p>
 
         <div className="mb-8">
-          <span className="text-4xl font-bold text-[var(--text-primary)]">
+          <span className="text-4xl font-light text-[var(--text-primary)]">
             {price}
           </span>
         </div>

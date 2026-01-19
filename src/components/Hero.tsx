@@ -19,7 +19,7 @@ export default function HomePage() {
         {
           opacity: 0,
           y: 50,
-        }
+        },
       );
 
       // Animation timeline
@@ -41,7 +41,7 @@ export default function HomePage() {
             duration: 1,
             ease: "power2.out",
           },
-          "-=0.4"
+          "-=0.4",
         )
         // Then subtitle
         .to(
@@ -52,7 +52,7 @@ export default function HomePage() {
             duration: 0.8,
             ease: "power2.out",
           },
-          "-=0.6"
+          "-=0.6",
         )
         // Finally CTA button
         .to(
@@ -63,7 +63,7 @@ export default function HomePage() {
             duration: 0.6,
             ease: "power2.out",
           },
-          "-=0.4"
+          "-=0.4",
         );
     }, heroRef);
 
@@ -109,7 +109,7 @@ export default function HomePage() {
                 <span>EXTERIOR</span>
                 <span className="text-[var(--primary)]">/</span>
               </div>
-              <div className="flex items-center gap-2 font-bold">
+              <div className="flex items-center gap-2 font-light">
                 <span>PERIODIC SERVICE</span>
                 <span className="text-[var(--primary)]">/</span>
               </div>

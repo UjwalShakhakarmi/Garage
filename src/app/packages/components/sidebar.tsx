@@ -30,10 +30,10 @@ export default function Sidebar() {
       className="w-64 bg-[var(--bg-zinc-900)] p-8 border-r border-[var(--border-zinc-700)] min-h-screen"
     >
       <div className="mb-12">
-        <h2 className="text-2xl font-bold text-[var(--text-primary)] mb-2">
+        <h2 className="text-2xl font-light text-[var(--text-primary)] mb-2">
           Choose Your
         </h2>
-        <h2 className="text-2xl font-bold text-[var(--text-primary)] mb-6">
+        <h2 className="text-2xl font-light text-[var(--text-primary)] mb-6">
           Perfect Plan
         </h2>
         <p className="text-[var(--text-secondary)]">🚲</p>

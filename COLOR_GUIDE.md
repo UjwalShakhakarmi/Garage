@@ -150,7 +150,7 @@ className = "bg-[color:var(--primary)/0.5] hover:bg-[color:var(--primary)/0.7]";
 
 ```tsx
 // Heading
-className = "text-white text-4xl font-bold";
+className = "text-white text-4xl font-light";
 
 // Subheading with brand color
 className = "text-blue-600 text-2xl";

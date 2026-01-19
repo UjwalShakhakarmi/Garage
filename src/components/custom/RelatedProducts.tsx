@@ -39,7 +39,7 @@ export function RelatedProducts({
 
     setCanScrollLeft(container.scrollLeft > 0);
     setCanScrollRight(
-      container.scrollLeft < container.scrollWidth - container.clientWidth - 10
+      container.scrollLeft < container.scrollWidth - container.clientWidth - 10,
     );
   };
 
@@ -80,7 +80,7 @@ export function RelatedProducts({
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold">Related Services</h2>
+          <h2 className="text-2xl font-light">Related Services</h2>
           <p className="text-sm text-[var(--text-secondary)] mt-1">
             Similar services you might be interested in
           </p>

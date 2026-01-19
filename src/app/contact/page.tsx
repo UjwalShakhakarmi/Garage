@@ -38,7 +38,7 @@ export default function ContactPage() {
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
+    >,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -145,7 +145,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 py-16 lg:py-24">
           <div className="max-w-3xl mx-auto text-center">
             <Badge className="mb-4">Get In Touch</Badge>
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+            <h1 className="text-4xl lg:text-6xl font-light mb-6">
               Contact
               <span className="text-[var(--primary)]"> Our Team</span>
             </h1>
@@ -423,7 +423,7 @@ export default function ContactPage() {
         <div>
           <div className="text-center mb-12">
             <Badge className="mb-4">FAQ</Badge>
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+            <h2 className="text-3xl lg:text-4xl font-light mb-4">
               Frequently Asked Questions
             </h2>
             <p className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
@@ -437,7 +437,7 @@ export default function ContactPage() {
                 key={index}
                 className={cn(
                   "cursor-pointer transition-all",
-                  openFaq === index && "border-[var(--primary)]/30"
+                  openFaq === index && "border-[var(--primary)]/30",
                 )}
                 onClick={() => setOpenFaq(openFaq === index ? null : index)}
               >
@@ -447,7 +447,7 @@ export default function ContactPage() {
                     <div
                       className={cn(
                         "w-6 h-6 flex-shrink-0 transition-transform",
-                        openFaq === index && "rotate-180"
+                        openFaq === index && "rotate-180",
                       )}
                     >
                       <span className="text-2xl text-[var(--primary)]">↓</span>

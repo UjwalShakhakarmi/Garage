@@ -55,7 +55,7 @@ export function FilterSidebar({
         "space-y-6",
         isMobile &&
           "fixed inset-0 z-50 bg-[var(--bg-primary)] p-6 overflow-y-auto",
-        className
+        className,
       )}
     >
       {/* Mobile Header */}
@@ -63,7 +63,7 @@ export function FilterSidebar({
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2">
             <SlidersHorizontal className="w-5 h-5 text-[var(--primary)]" />
-            <h2 className="text-xl font-bold">Filters</h2>
+            <h2 className="text-xl font-light">Filters</h2>
           </div>
           <Button variant="ghost" size="icon" onClick={onClose}>
             <X className="w-5 h-5" />
@@ -105,7 +105,7 @@ export function FilterSidebar({
                 "w-full flex items-center justify-between p-3 rounded-lg transition-all",
                 filters.category === category.id
                   ? "bg-[var(--primary)] text-[var(--bg-primary)]"
-                  : "bg-[var(--bg-zinc-900)] hover:bg-[var(--bg-zinc-800)] text-[var(--text-primary)]"
+                  : "bg-[var(--bg-zinc-900)] hover:bg-[var(--bg-zinc-800)] text-[var(--text-primary)]",
               )}
             >
               <span className="font-medium text-sm">{category.name}</span>
@@ -143,7 +143,7 @@ export function FilterSidebar({
                 "w-full flex items-center p-3 rounded-lg transition-all text-sm",
                 filters.sortBy === option.value
                   ? "bg-[var(--secondary)] text-[var(--text-primary)]"
-                  : "bg-[var(--bg-zinc-900)] hover:bg-[var(--bg-zinc-800)] text-[var(--text-primary)]"
+                  : "bg-[var(--bg-zinc-900)] hover:bg-[var(--bg-zinc-800)] text-[var(--text-primary)]",
               )}
             >
               {option.label}
@@ -171,7 +171,7 @@ export function FilterSidebar({
                 onChange={(e) =>
                   handlePriceChange(
                     Number(e.target.value),
-                    filters.priceRange[1]
+                    filters.priceRange[1],
                   )
                 }
                 className="text-sm"
@@ -189,7 +189,7 @@ export function FilterSidebar({
                 onChange={(e) =>
                   handlePriceChange(
                     filters.priceRange[0],
-                    Number(e.target.value)
+                    Number(e.target.value),
                   )
                 }
                 className="text-sm"

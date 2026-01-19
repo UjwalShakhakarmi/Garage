@@ -58,7 +58,7 @@ export default function Home() {
         <div className="flex-1 p-8 md:p-12">
           {/* Title Section */}
           <div ref={titleRef} className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-2 text-[var(--text-primary)]">
+            <h1 className="text-4xl md:text-5xl font-light mb-2 text-[var(--text-primary)]">
               Choose Your <br /> Perfect Plan{" "}
               <span className="text-2xl">🚲</span>
             </h1>

@@ -39,7 +39,7 @@ export default function LocateUsSection() {
             end: "bottom 20%",
             toggleActions: "play none none reverse",
           },
-        }
+        },
       );
 
       // Content animation
@@ -59,7 +59,7 @@ export default function LocateUsSection() {
             start: "top 85%",
             toggleActions: "play none none reverse",
           },
-        }
+        },
       );
 
       // Map and shop images animation
@@ -82,7 +82,7 @@ export default function LocateUsSection() {
             start: "top 85%",
             toggleActions: "play none none reverse",
           },
-        }
+        },
       );
 
       // Floating animation for location icons
@@ -197,7 +197,7 @@ export default function LocateUsSection() {
                 <MapPin className="w-6 h-6 text-black" />
               </div>
               <div>
-                <h2 className="text-3xl font-bold text-black mb-4">
+                <h2 className="text-3xl font-light text-black mb-4">
                   Motor & Mechanix
                 </h2>
                 <p className="text-lg text-black leading-relaxed">
